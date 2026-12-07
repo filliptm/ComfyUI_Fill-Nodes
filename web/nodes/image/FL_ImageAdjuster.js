@@ -7,6 +7,7 @@ function hideWidgetForGood(node, widget) {
     widget.origComputeSize = widget.computeSize;
     widget.origSerializeValue = widget.serializeValue;
     widget.computeSize = () => [0, -4];
+    widget.hidden = true;
     widget.type = "converted-widget";
 }
 
